@@ -1,22 +1,24 @@
 cff-version: 1.2.0
-message: "If you use this research or cite this paper, please cite it as below."
+message: "If you use this research, code, or datasets for non-commercial science, please cite it as below."
 authors:
   - family-names: "San Nicolás Montero"
     given-names: "David"
     alias: "David San Nicolás"
     orcid: "https://orcid.org/0009-0000-9977-007X"
-title: "Grounded Computational Analogs of Synthetic Consciousness: Epistemic Closure, Thermodynamic Homeostasis, and Biphasic Prospective Daydreaming"
-version: "4.0.0"
-doi: 10.5281/zenodo.23990811
-date-released: 2026-11-06
-url: "https://zenodo.org/records/23990811"
+    affiliation: "Independent Researcher, Madrid, Spain"
+title: "Ascendant Phase 5 (Milestones 5.0–5.6): Operationalizing Consciousness Indicator Properties in a Compact Embodied Agent"
+version: "5.6.2"
+doi: 10.5281/zenodo.25101860
+date-released: 2026-12-12
+url: "https://zenodo.org/records/25101860"
 repository-code: "https://github.com/Davidsnm/ascendant-synthetic-consciousness"
-license: "CC-BY-NC-4.0"
+license: "PolyForm-Noncommercial-1.0.0"
 keywords:
-  - "synthetic consciousness"
-  - "symbol grounding"
-  - "active inference"
-  - "epistemic closure"
-  - "markov blanket"
-  - "cognitive architectures"
-  - "biphasic daydreaming"
+  - "Artificial Life"
+  - "Consciousness Indicators"
+  - "Global Workspace Theory"
+  - "Higher-Order Metacognition"
+  - "Attention Schema Theory"
+  - "Predictive Coding"
+  - "Symbiotic Consciousness"
+  - "Markov Blanket"
