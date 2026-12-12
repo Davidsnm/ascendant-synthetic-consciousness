@@ -4,9 +4,9 @@
 
 # Project Ascendant: Grounded Computational Analogs of Synthetic Consciousness
 
-[![DOI - Phase 5 (Artificial Life)](https://zenodo.org/badge/DOI/10.5281/zenodo.25101860.svg)](https://doi.org/10.5281/zenodo.25101860)
+[![DOI - Phase 5 (Primary Release)](https://zenodo.org/badge/DOI/10.5281/zenodo.25101860.svg)](https://doi.org/10.5281/zenodo.25101860)
+[![DOI - Symbiotic Consciousness (Common Theory)](https://zenodo.org/badge/DOI/10.5281/zenodo.24285451.svg)](https://doi.org/10.5281/zenodo.24285451)
 [![DOI - Phase 4 (Synthetic Mind)](https://zenodo.org/badge/DOI/10.5281/zenodo.24757866.svg)](https://doi.org/10.5281/zenodo.24757866)
-[![DOI - Symbiotic Consciousness Annex](https://zenodo.org/badge/DOI/10.5281/zenodo.24285451.svg)](https://doi.org/10.5281/zenodo.24285451)
 [![DOI - Master Paper v6 (Phase 3)](https://zenodo.org/badge/DOI/10.5281/zenodo.23990811.svg)](https://doi.org/10.5281/zenodo.23990811)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0000--9977--007X-green.svg)](https://orcid.org/0009-0000-9977-007X)
 [![Google Scholar Portal](https://img.shields.io/badge/Academic_Portal-GitHub_Pages-blue.svg)](https://davidsnm.github.io/ascendant-synthetic-consciousness/)
@@ -18,9 +18,9 @@
 
 ---
 
-## 📚 Publications & Scientific Pre-prints (Chronological Program: Phases 3 → 5)
+## 📚 Primary Publications & Theoretical Framework
 
-### 1. Phase 5 (Latest — Submitted Target: *Artificial Life*, MIT Press)
+### 1. Phase 5 (Primary Computational Release — Latest Version · Target: *Artificial Life*, MIT Press)
 * **Title:** *Operationalizing Consciousness Indicator Properties in a Compact Embodied Agent: Graded Causal Evaluation Across Three Theoretical Frameworks*
 * **Zenodo DOI (Code, Frozen JSONs & SHA-256 Seals):** [10.5281/zenodo.25101860](https://doi.org/10.5281/zenodo.25101860)
 * **Canonical Landing Page (Google Scholar):** [Phase 5 Landing Page (EN)](https://davidsnm.github.io/ascendant-synthetic-consciousness/phase5-consciousness-indicators.html)
@@ -39,18 +39,23 @@
   - **External Baselines (`RecurrentPPOGRU128`, `FeedforwardWindowNet`, `FeedforwardCNNMatched` `58,972` vs. `59,131` params):** Isolate architectural capabilities absent by design in model-free RL (e.g., `GWT-4` dynamic switch `100.0%` vs. `6.5%` PPO; `AE-1` 3-option extinction devaluation + positive revaluation `100.0%` vs. `34.1%` PPO; `Pennartz #3` costly caution payoff `+0.875` vs. `+0.592` PPO; `Pennartz #5` visual hysteresis `0.235` vs. `0.000` matched CNN).
   - **Honest Negative Controls:** Auxiliary social tasks (`F6.2`, `F13b`) are explicitly withdrawn because ablations exceeded the intact model, and *Sally–Anne* (`F13c`) remains at chance (`33.3%`).
 
-### 2. Phase 4 — Preregistered Confirmatory Evaluation of the Synthetic Mind Architecture (v3.0)
-* **Title (ES):** *Proyecto Ascendant — Fase 4: Evaluación Experimental Confirmatoria de una Arquitectura de Mente Sintética bajo Clausura de Manta de Markov (v3.0)*
-* **Zenodo DOI:** [10.5281/zenodo.24757866](https://doi.org/10.5281/zenodo.24757866)
-* **Canonical Landing Page (Google Scholar):** [Phase 4 Landing Page (ES/EN)](https://davidsnm.github.io/ascendant-synthetic-consciousness/phase4-synthetic-mind.html)
-* **Scope & Scientific Role:** Preregistered confirmatory battery (`15` blocks `F0–F14` + `F2d`, `>1,600` deterministic frozen sessions) establishing the 3-layer Markov-blanket architecture, 2,000-slot Z1/Z2/Z3 episodic memory, tripartite chronesthesia, Zone 0 SWR working memory, and Tulving Source Guard. Crucially, Phase 4 transparently documented **five negative empirical boundaries** (`F5` efference-copy under-weighting, `F9b` uncalibrated confidence, `F3b` post-NREM ordinal degradation, `F2a/F2d` chronesthesia saturation/discounting, and `F14` `AST-1` selectivity) that directly motivated the engineering of Phase 5.
-
-### 3. Theoretical-Philosophical Framework — Symbiotic Consciousness
+### 2. Theoretical-Philosophical Framework — Symbiotic Consciousness (Common Foundation Across All Phases)
 * **Title (EN):** *Theoretical-Philosophical Annex: Symbiotic Consciousness — The "Self" as a Functional Self-Deception Interface in the Face of Homeostatic Asymmetry*
 * **Título (ES):** *Anexo Teórico-Filosófico: La Consciencia Simbiótica — El «Yo» como Interfaz de Autoengaño Funcional ante la Asimetría Homeostática*
 * **Official DOI:** [10.5281/zenodo.24285451](https://doi.org/10.5281/zenodo.24285451)
 * **Canonical Landing Pages:** [English](https://davidsnm.github.io/ascendant-synthetic-consciousness/symbiotic-consciousness.html) · [Español](https://davidsnm.github.io/ascendant-synthetic-consciousness/consciencia-simbiotica.html)
 * **Full-Text PDFs:** [English PDF (46 pages)](./docs/pdf/THEORETICAL_PHILOSOPHICAL_ANNEX_SYMBIOTIC_CONSCIOUSNESS.pdf) · [PDF en Español (42 páginas)](./docs/pdf/ANEXO_TEORICO_FILOSOFICO_CONSCIENCIA_SIMBIOTICA.pdf)
+* **Role in Program:** Proposes the **Symbiotic Consciousness** theory that underpins all computational phases of Project Ascendant—framing the "Self" as an emergent functional interface arising from constitutive homeostatic vulnerability, asymmetric access between $\mathcal{M}_R$ and $\mathcal{M}_I$, and somatomnemic integration.
+
+---
+
+## 🧭 Historical & Iterative Lineage (Phases 3 & 4)
+
+### 3. Phase 4 — Preregistered Confirmatory Evaluation of the Synthetic Mind Architecture (v3.0)
+* **Title (ES):** *Proyecto Ascendant — Fase 4: Evaluación Experimental Confirmatoria de una Arquitectura de Mente Sintética bajo Clausura de Manta de Markov (v3.0)*
+* **Zenodo DOI:** [10.5281/zenodo.24757866](https://doi.org/10.5281/zenodo.24757866)
+* **Canonical Landing Page (Google Scholar):** [Phase 4 Landing Page (ES/EN)](https://davidsnm.github.io/ascendant-synthetic-consciousness/phase4-synthetic-mind.html)
+* **Scope & Scientific Role:** Preregistered confirmatory battery (`15` blocks `F0–F14` + `F2d`, `>1,600` deterministic frozen sessions) establishing the 3-layer Markov-blanket architecture, 2,000-slot Z1/Z2/Z3 episodic memory, tripartite chronesthesia, Zone 0 SWR working memory, and Tulving Source Guard. Crucially, Phase 4 transparently documented **five negative empirical boundaries** (`F5` efference-copy under-weighting, `F9b` uncalibrated confidence, `F3b` post-NREM ordinal degradation, `F2a/F2d` chronesthesia saturation/discounting, and `F14` `AST-1` selectivity) that directly motivated the engineering of Phase 5.
 
 ### 4. Phase 3 — Computational Foundations (Master Paper v6)
 * **Title (EN):** *Grounded Computational Analogs of Synthetic Consciousness: Epistemic Closure, Thermodynamic Homeostasis, and Biphasic Prospective Daydreaming*
